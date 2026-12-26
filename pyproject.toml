@@ -1,0 +1,12 @@
+[project]
+name = "lao-lora"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.12"
+dependencies = [
+    "datasets>=5.2.0",
+    "huggingface-hub>=2.4.0",
+    "mlx-lm>=0.32.2",
+    "pandas>=3.1.1",
+    "pyarrow>=26.0.1",
+]

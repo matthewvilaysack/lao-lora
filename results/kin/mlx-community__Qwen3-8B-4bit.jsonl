@@ -1,0 +1,130 @@
+{"task":"mcq","lao":"ພໍ່","label":"match","gold":"A","pred":"A","correct":true,"contains":true,"raw":"Answer: A. ພໍ່"}
+{"task":"mcq","lao":"ພໍ່","label":"match","gold":"B","pred":"B","correct":true,"contains":true,"raw":"Answer: B. ພໍ່"}
+{"task":"mcq","lao":"ພໍ່","label":"match","gold":"C","pred":"C","correct":true,"contains":true,"raw":"Answer: C. ພໍ່"}
+{"task":"mcq","lao":"ພໍ່","label":"match","gold":"D","pred":"D","correct":true,"contains":true,"raw":"Answer: D. ພໍ່"}
+{"task":"mcq","lao":"ແມ່","label":"match","gold":"A","pred":"A","correct":true,"contains":true,"raw":"Answer: A. ແມ່"}
+{"task":"mcq","lao":"ແມ່","label":"match","gold":"B","pred":"B","correct":true,"contains":true,"raw":"Answer: B. ແມ່"}
+{"task":"mcq","lao":"ແມ່","label":"match","gold":"C","pred":"C","correct":true,"contains":true,"raw":"Answer: C. ແມ່"}
+{"task":"mcq","lao":"ແມ່","label":"match","gold":"D","pred":"D","correct":true,"contains":true,"raw":"Answer: D. ແມ່"}
+{"task":"mcq","lao":"ຜົວ","label":"match","gold":"A","pred":"A","correct":true,"contains":true,"raw":"Answer: A. ຜົວ"}
+{"task":"mcq","lao":"ຜົວ","label":"match","gold":"B","pred":"B","correct":true,"contains":true,"raw":"Answer: B. ຜົວ"}
+{"task":"mcq","lao":"ຜົວ","label":"match","gold":"C","pred":"C","correct":true,"contains":true,"raw":"Answer: C. ຜົວ"}
+{"task":"mcq","lao":"ຜົວ","label":"match","gold":"D","pred":"D","correct":true,"contains":true,"raw":"Answer: D. ຜົວ"}
+{"task":"mcq","lao":"ເມຍ","label":"match","gold":"A","pred":"A","correct":true,"contains":true,"raw":"Answer: A. ເມຍ"}
+{"task":"mcq","lao":"ເມຍ","label":"match","gold":"B","pred":"B","correct":true,"contains":true,"raw":"Answer: B. ເມຍ"}
+{"task":"mcq","lao":"ເມຍ","label":"match","gold":"C","pred":"C","correct":true,"contains":true,"raw":"Answer: C. ເມຍ"}
+{"task":"mcq","lao":"ເມຍ","label":"match","gold":"D","pred":"D","correct":true,"contains":true,"raw":"Answer: D. ເມຍ"}
+{"task":"mcq","lao":"ລູກຊາຍ","label":"match","gold":"A","pred":"A","correct":true,"contains":true,"raw":"Answer: A. ລູກຊາຍ"}
+{"task":"mcq","lao":"ລູກຊາຍ","label":"match","gold":"B","pred":"B","correct":true,"contains":true,"raw":"Answer: B. ລູກຊາຍ"}
+{"task":"mcq","lao":"ລູກຊາຍ","label":"match","gold":"C","pred":"C","correct":true,"contains":true,"raw":"Answer: C. ລູກຊາຍ"}
+{"task":"mcq","lao":"ລູກຊາຍ","label":"match","gold":"D","pred":"D","correct":true,"contains":true,"raw":"Answer: D. ລູກຊາຍ"}
+{"task":"mcq","lao":"ລູກສາວ","label":"match","gold":"A","pred":"A","correct":true,"contains":true,"raw":"Answer: A. ລູກສາວ"}
+{"task":"mcq","lao":"ລູກສາວ","label":"match","gold":"B","pred":"B","correct":true,"contains":true,"raw":"Answer: B. ລູກສາວ"}
+{"task":"mcq","lao":"ລູກສາວ","label":"match","gold":"C","pred":"C","correct":true,"contains":true,"raw":"Answer: C. ລູກສາວ"}
+{"task":"mcq","lao":"ລູກສາວ","label":"match","gold":"D","pred":"D","correct":true,"contains":true,"raw":"Answer: D. ລູກສາວ"}
+{"task":"mcq","lao":"ປູ່","label":"gap","gold":"A","pred":"A","correct":true,"contains":true,"raw":"Answer: A. ປູ່"}
+{"task":"mcq","lao":"ປູ່","label":"gap","gold":"B","pred":"B","correct":true,"contains":true,"raw":"Answer: B. ປູ່"}
+{"task":"mcq","lao":"ປູ່","label":"gap","gold":"C","pred":"C","correct":true,"contains":true,"raw":"Answer: C. ປູ່"}
+{"task":"mcq","lao":"ປູ່","label":"gap","gold":"D","pred":"C","correct":false,"contains":false,"raw":"Answer: C. ພໍ່ເຖົ�"}
+{"task":"mcq","lao":"ຍ່າ","label":"gap","gold":"A","pred":"A","correct":true,"contains":true,"raw":"Answer: A. ຍ່າ"}
+{"task":"mcq","lao":"ຍ່າ","label":"gap","gold":"B","pred":"B","correct":true,"contains":true,"raw":"Answer: B. ຍ່າ"}
+{"task":"mcq","lao":"ຍ່າ","label":"gap","gold":"C","pred":"B","correct":false,"contains":false,"raw":"Answer: B. ຫຼານຊາຍ"}
+{"task":"mcq","lao":"ຍ່າ","label":"gap","gold":"D","pred":"B","correct":false,"contains":false,"raw":"Answer: B. ຫຼານຊາຍ"}
+{"task":"mcq","lao":"ພໍ່ຕູ້","label":"gap","gold":"A","pred":"A","correct":true,"contains":true,"raw":"Answer: A. ພໍ່ຕູ້"}
+{"task":"mcq","lao":"ພໍ່ຕູ້","label":"gap","gold":"B","pred":"B","correct":true,"contains":true,"raw":"Answer: B. ພໍ່ຕູ້"}
+{"task":"mcq","lao":"ພໍ່ຕູ້","label":"gap","gold":"C","pred":"C","correct":true,"contains":true,"raw":"Answer: C. ພໍ່ຕູ້"}
+{"task":"mcq","lao":"ພໍ່ຕູ້","label":"gap","gold":"D","pred":"D","correct":true,"contains":true,"raw":"Answer: D. ພໍ່ຕູ້"}
+{"task":"mcq","lao":"ພໍ່ເຖົ້າ","label":"gap","gold":"A","pred":"A","correct":true,"contains":true,"raw":"Answer: A. ພໍ່ເຖົ�"}
+{"task":"mcq","lao":"ພໍ່ເຖົ້າ","label":"gap","gold":"B","pred":"B","correct":true,"contains":true,"raw":"Answer: B. ພໍ່ເຖົ�"}
+{"task":"mcq","lao":"ພໍ່ເຖົ້າ","label":"gap","gold":"C","pred":"C","correct":true,"contains":true,"raw":"Answer: C. ພໍ່ເຖົ�"}
+{"task":"mcq","lao":"ພໍ່ເຖົ້າ","label":"gap","gold":"D","pred":"D","correct":true,"contains":true,"raw":"Answer: D. ພໍ່ເຖົ�"}
+{"task":"mcq","lao":"ແມ່ຕູ້","label":"gap","gold":"A","pred":"A","correct":true,"contains":true,"raw":"Answer: A. ແມ່ຕູ້"}
+{"task":"mcq","lao":"ແມ່ຕູ້","label":"gap","gold":"B","pred":"B","correct":true,"contains":true,"raw":"Answer: B. ແມ່ຕູ້"}
+{"task":"mcq","lao":"ແມ່ຕູ້","label":"gap","gold":"C","pred":"A","correct":false,"contains":false,"raw":"Answer: A. ລຸງ"}
+{"task":"mcq","lao":"ແມ່ຕູ້","label":"gap","gold":"D","pred":"D","correct":true,"contains":true,"raw":"Answer: D. ແມ່ຕູ້"}
+{"task":"mcq","lao":"ແມ່ເຖົ້າ","label":"gap","gold":"A","pred":"A","correct":true,"contains":true,"raw":"Answer: A. ແມ່ເຖົ້"}
+{"task":"mcq","lao":"ແມ່ເຖົ້າ","label":"gap","gold":"B","pred":"B","correct":true,"contains":true,"raw":"Answer: B. ແມ່ເຖົ້"}
+{"task":"mcq","lao":"ແມ່ເຖົ້າ","label":"gap","gold":"C","pred":"C","correct":true,"contains":true,"raw":"Answer: C. ແມ່ເຖົ້"}
+{"task":"mcq","lao":"ແມ່ເຖົ້າ","label":"gap","gold":"D","pred":"D","correct":true,"contains":true,"raw":"Answer: D. ແມ່ເຖົ້"}
+{"task":"mcq","lao":"ລຸງ","label":"gap","gold":"A","pred":"A","correct":true,"contains":true,"raw":"Answer: A. ລຸງ"}
+{"task":"mcq","lao":"ລຸງ","label":"gap","gold":"B","pred":"B","correct":true,"contains":true,"raw":"Answer: B. ລຸງ"}
+{"task":"mcq","lao":"ລຸງ","label":"gap","gold":"C","pred":"C","correct":true,"contains":true,"raw":"Answer: C. ລຸງ"}
+{"task":"mcq","lao":"ລຸງ","label":"gap","gold":"D","pred":"A","correct":false,"contains":false,"raw":"Answer: A. ແມ່ຕູ້"}
+{"task":"mcq","lao":"ປ້າ","label":"gap","gold":"A","pred":"B","correct":false,"contains":false,"raw":"Answer: B. ປູ່"}
+{"task":"mcq","lao":"ປ້າ","label":"gap","gold":"B","pred":"A","correct":false,"contains":false,"raw":"Answer: A. ປູ່"}
+{"task":"mcq","lao":"ປ້າ","label":"gap","gold":"C","pred":"A","correct":false,"contains":false,"raw":"Answer: A. ປູ່"}
+{"task":"mcq","lao":"ປ້າ","label":"gap","gold":"D","pred":"A","correct":false,"contains":false,"raw":"Answer: A. ປູ່"}
+{"task":"mcq","lao":"ອາວ","label":"gap","gold":"A","pred":"B","correct":false,"contains":false,"raw":"Answer: B. ອາ"}
+{"task":"mcq","lao":"ອາວ","label":"gap","gold":"B","pred":"B","correct":true,"contains":true,"raw":"Answer: B. ອາວ"}
+{"task":"mcq","lao":"ອາວ","label":"gap","gold":"C","pred":"C","correct":true,"contains":true,"raw":"Answer: C. ອາວ"}
+{"task":"mcq","lao":"ອາວ","label":"gap","gold":"D","pred":"C","correct":false,"contains":false,"raw":"Answer: C. ພໍ່ຕູ້"}
+{"task":"mcq","lao":"ອາ","label":"gap","gold":"A","pred":"A","correct":true,"contains":true,"raw":"Answer: A. ອາ"}
+{"task":"mcq","lao":"ອາ","label":"gap","gold":"B","pred":"B","correct":true,"contains":true,"raw":"Answer: B. ອາ"}
+{"task":"mcq","lao":"ອາ","label":"gap","gold":"C","pred":"B","correct":false,"contains":false,"raw":"Answer: B. ເອື້ອຍ"}
+{"task":"mcq","lao":"ອາ","label":"gap","gold":"D","pred":"B","correct":false,"contains":false,"raw":"Answer: B. ເອື້ອຍ"}
+{"task":"mcq","lao":"ນ້າບ່າວ","label":"gap","gold":"A","pred":"A","correct":true,"contains":true,"raw":"Answer: A. ນ້າບ່າວ"}
+{"task":"mcq","lao":"ນ້າບ່າວ","label":"gap","gold":"B","pred":"B","correct":true,"contains":true,"raw":"Answer: B. ນ້າບ່າວ"}
+{"task":"mcq","lao":"ນ້າບ່າວ","label":"gap","gold":"C","pred":"C","correct":true,"contains":true,"raw":"Answer: C. ນ້າບ່າວ"}
+{"task":"mcq","lao":"ນ້າບ່າວ","label":"gap","gold":"D","pred":"C","correct":false,"contains":false,"raw":"Answer: C. ລຸງ"}
+{"task":"mcq","lao":"ນ້າສາວ","label":"gap","gold":"A","pred":"D","correct":false,"contains":false,"raw":"Answer: D. ນ້ອງສາວ"}
+{"task":"mcq","lao":"ນ້າສາວ","label":"gap","gold":"B","pred":"B","correct":true,"contains":true,"raw":"Answer: B. ນ້າສາວ"}
+{"task":"mcq","lao":"ນ້າສາວ","label":"gap","gold":"C","pred":"D","correct":false,"contains":false,"raw":"Answer: D. ນ້ອງສາວ"}
+{"task":"mcq","lao":"ນ້າສາວ","label":"gap","gold":"D","pred":"C","correct":false,"contains":false,"raw":"Answer: C. ນ້ອງສາວ"}
+{"task":"mcq","lao":"ເອື້ອຍ","label":"gap","gold":"A","pred":"D","correct":false,"contains":false,"raw":"Answer: D. ອາ"}
+{"task":"mcq","lao":"ເອື້ອຍ","label":"gap","gold":"B","pred":"B","correct":true,"contains":true,"raw":"Answer: B. ເອື້ອຍ\n\n**"}
+{"task":"mcq","lao":"ເອື້ອຍ","label":"gap","gold":"C","pred":"B","correct":false,"contains":false,"raw":"Answer: B. ນ້ອງ"}
+{"task":"mcq","lao":"ເອື້ອຍ","label":"gap","gold":"D","pred":"C","correct":false,"contains":false,"raw":"Answer: C. ອາ"}
+{"task":"mcq","lao":"ອ້າຍ","label":"gap","gold":"A","pred":"A","correct":true,"contains":true,"raw":"Answer: A. ອ້າຍ"}
+{"task":"mcq","lao":"ອ້າຍ","label":"gap","gold":"B","pred":"B","correct":true,"contains":true,"raw":"Answer: B. ອ້າຍ"}
+{"task":"mcq","lao":"ອ້າຍ","label":"gap","gold":"C","pred":"C","correct":true,"contains":true,"raw":"Answer: C. ອ້າຍ"}
+{"task":"mcq","lao":"ອ້າຍ","label":"gap","gold":"D","pred":"D","correct":true,"contains":true,"raw":"Answer: D. ອ້າຍ"}
+{"task":"mcq","lao":"ນ້ອງ","label":"gap","gold":"A","pred":"A","correct":true,"contains":true,"raw":"Answer: A. ນ້ອງ"}
+{"task":"mcq","lao":"ນ້ອງ","label":"gap","gold":"B","pred":"B","correct":true,"contains":true,"raw":"Answer: B. ນ້ອງ"}
+{"task":"mcq","lao":"ນ້ອງ","label":"gap","gold":"C","pred":"C","correct":true,"contains":true,"raw":"Answer: C. ນ້ອງ"}
+{"task":"mcq","lao":"ນ້ອງ","label":"gap","gold":"D","pred":"D","correct":true,"contains":true,"raw":"Answer: D. ນ້ອງ"}
+{"task":"mcq","lao":"ນ້ອງສາວ","label":"gap","gold":"A","pred":"A","correct":true,"contains":true,"raw":"Answer: A. ນ້ອງສາວ"}
+{"task":"mcq","lao":"ນ້ອງສາວ","label":"gap","gold":"B","pred":"B","correct":true,"contains":true,"raw":"Answer: B. ນ້ອງສາວ"}
+{"task":"mcq","lao":"ນ້ອງສາວ","label":"gap","gold":"C","pred":"C","correct":true,"contains":true,"raw":"Answer: C. ນ້ອງສາວ"}
+{"task":"mcq","lao":"ນ້ອງສາວ","label":"gap","gold":"D","pred":"D","correct":true,"contains":true,"raw":"Answer: D. ນ້ອງສາວ"}
+{"task":"mcq","lao":"ນ້ອງຊາຍ","label":"gap","gold":"A","pred":"A","correct":true,"contains":true,"raw":"Answer: A. ນ້ອງຊາຍ"}
+{"task":"mcq","lao":"ນ້ອງຊາຍ","label":"gap","gold":"B","pred":"B","correct":true,"contains":true,"raw":"Answer: B. ນ້ອງຊາຍ"}
+{"task":"mcq","lao":"ນ້ອງຊາຍ","label":"gap","gold":"C","pred":"C","correct":true,"contains":true,"raw":"Answer: C. ນ້ອງຊາຍ"}
+{"task":"mcq","lao":"ນ້ອງຊາຍ","label":"gap","gold":"D","pred":"D","correct":true,"contains":true,"raw":"Answer: D. ນ້ອງຊາຍ"}
+{"task":"mcq","lao":"ຫຼານຊາຍ","label":"partial","gold":"A","pred":"A","correct":true,"contains":true,"raw":"Answer: A. ຫຼານຊາຍ"}
+{"task":"mcq","lao":"ຫຼານຊາຍ","label":"partial","gold":"B","pred":"B","correct":true,"contains":true,"raw":"Answer: B. ຫຼານຊາຍ"}
+{"task":"mcq","lao":"ຫຼານຊາຍ","label":"partial","gold":"C","pred":"C","correct":true,"contains":true,"raw":"Answer: C. ຫຼານຊາຍ"}
+{"task":"mcq","lao":"ຫຼານຊາຍ","label":"partial","gold":"D","pred":"D","correct":true,"contains":true,"raw":"Answer: D. ຫຼານຊາຍ"}
+{"task":"mcq","lao":"ຫຼານສາວ","label":"partial","gold":"A","pred":"A","correct":true,"contains":true,"raw":"Answer: A. ຫຼານສາວ"}
+{"task":"mcq","lao":"ຫຼານສາວ","label":"partial","gold":"B","pred":"B","correct":true,"contains":true,"raw":"Answer: B. ຫຼານສາວ"}
+{"task":"mcq","lao":"ຫຼານສາວ","label":"partial","gold":"C","pred":"C","correct":true,"contains":true,"raw":"Answer: C. ຫຼານສາວ"}
+{"task":"mcq","lao":"ຫຼານສາວ","label":"partial","gold":"D","pred":"D","correct":true,"contains":true,"raw":"Answer: D. ຫຼານສາວ"}
+{"task":"mcq","lao":"ພີ່ນ້ອງ","label":"partial","gold":"A","pred":"A","correct":true,"contains":true,"raw":"Answer: A. ພີ່ນ້ອງ"}
+{"task":"mcq","lao":"ພີ່ນ້ອງ","label":"partial","gold":"B","pred":"B","correct":true,"contains":true,"raw":"Answer: B. ພີ່ນ້ອງ"}
+{"task":"mcq","lao":"ພີ່ນ້ອງ","label":"partial","gold":"C","pred":"C","correct":true,"contains":true,"raw":"Answer: C. ພີ່ນ້ອງ"}
+{"task":"mcq","lao":"ພີ່ນ້ອງ","label":"partial","gold":"D","pred":"D","correct":true,"contains":true,"raw":"Answer: D. ພີ່ນ້ອງ"}
+{"task":"gen","lao":"ພໍ່","label":"match","gold":["ພໍ່"],"pred":"ພ້ອມ","correct":false,"contains":false,"raw":"ພ້ອມ"}
+{"task":"gen","lao":"ແມ່","label":"match","gold":["ແມ່"],"pred":"ມື່ນ","correct":false,"contains":false,"raw":"ມື່ນ"}
+{"task":"gen","lao":"ຜົວ","label":"match","gold":["ຜົວ"],"pred":"ດູ່ດີ່ງ","correct":false,"contains":false,"raw":"ດູ່ດີ່ງ"}
+{"task":"gen","lao":"ເມຍ","label":"match","gold":["ເມຍ"],"pred":"ເຈົ້າເຈົ້າ","correct":false,"contains":false,"raw":"ເຈົ້າເຈົ້າ"}
+{"task":"gen","lao":"ລູກຊາຍ","label":"match","gold":["ລູກຊາຍ"],"pred":"ເດືອນ","correct":false,"contains":false,"raw":"ເດືອນ"}
+{"task":"gen","lao":"ລູກສາວ","label":"match","gold":["ລູກສາວ"],"pred":"ດູເດີ","correct":false,"contains":false,"raw":"ດູເດີ"}
+{"task":"gen","lao":"ປູ່","label":"gap","gold":["ປູ່"],"pred":"ພ້ອມແບບພ້ອມ","correct":false,"contains":false,"raw":"ພ້ອມແບບພ້ອມ"}
+{"task":"gen","lao":"ຍ່າ","label":"gap","gold":["ຍ່າ"],"pred":"ເຈົ້າແມ່ນມື້ນແບບໃດ","correct":false,"contains":false,"raw":"ເຈົ້າແມ່ນມື້ນແບບໃດ?"}
+{"task":"gen","lao":"ພໍ່ຕູ້","label":"gap","gold":["ພໍ່ຕູ້","ພໍ່ເຖົ້າ"],"pred":"ພ້ອມແບບພ້ອມ","correct":false,"contains":false,"raw":"ພ້ອມແບບພ້ອມ"}
+{"task":"gen","lao":"ພໍ່ເຖົ້າ","label":"gap","gold":["ພໍ່ຕູ້","ພໍ່ເຖົ້າ"],"pred":"ພ້ອມແບບພ້ອມ","correct":false,"contains":false,"raw":"ພ້ອມແບບພ້ອມ"}
+{"task":"gen","lao":"ແມ່ຕູ້","label":"gap","gold":["ແມ່ຕູ້","ແມ່ເຖົ້າ"],"pred":"ເຈົ້າແມ່ນມື້ນແບບໃຫມ່","correct":false,"contains":false,"raw":"ເຈົ້າແມ່ນມື້ນແບບໃໝ່."}
+{"task":"gen","lao":"ແມ່ເຖົ້າ","label":"gap","gold":["ແມ່ຕູ້","ແມ່ເຖົ້າ"],"pred":"ເຈົ້າແມ່ນມື້ນແບບໃຫມ່","correct":false,"contains":false,"raw":"ເຈົ້າແມ່ນມື້ນແບບໃໝ່."}
+{"task":"gen","lao":"ລຸງ","label":"gap","gold":["ລຸງ"],"pred":"໐ີ້ມີ້ນີ້","correct":false,"contains":false,"raw":"໐ີ້ມີ້ນີ້"}
+{"task":"gen","lao":"ປ້າ","label":"gap","gold":["ປ້າ"],"pred":"໐ີ້ມີ້ນີ້","correct":false,"contains":false,"raw":"໐ີ້ມີ້ນີ້"}
+{"task":"gen","lao":"ອາວ","label":"gap","gold":["ອາວ"],"pred":"໗ີ້ງີ້ງ","correct":false,"contains":false,"raw":"໗ີ້ງີ້ງ"}
+{"task":"gen","lao":"ອາ","label":"gap","gold":["ອາ"],"pred":"ສາງເຈົ້າ","correct":false,"contains":false,"raw":"ສາງເຈົ້າ"}
+{"task":"gen","lao":"ນ້າບ່າວ","label":"gap","gold":["ນ້າບ່າວ"],"pred":"໗ີ້ງີ້ງີ້ງ","correct":false,"contains":false,"raw":"໗ີ້ງີ້ງີ້ງ"}
+{"task":"gen","lao":"ນ້າສາວ","label":"gap","gold":["ນ້າສາວ"],"pred":"໗ີ້ຫີ່ງ","correct":false,"contains":false,"raw":"໗ີ້ຫີ່ງ"}
+{"task":"gen","lao":"ເອື້ອຍ","label":"gap","gold":["ເອື້ອຍ"],"pred":"ເຈົ້າເຈົ້າເຈົ້າ","correct":false,"contains":false,"raw":"ເຈົ້າເຈົ້າເຈົ້າ"}
+{"task":"gen","lao":"ອ້າຍ","label":"gap","gold":["ອ້າຍ"],"pred":"໐ີ້ມີ້ນ້ອງ","correct":false,"contains":false,"raw":"໐ີ້ມີ້ນ້ອງ"}
+{"task":"gen","lao":"ນ້ອງ","label":"gap","gold":["ນ້ອງ"],"pred":"໗ີ້ນ້ອຍ","correct":false,"contains":false,"raw":"໗ີ້ນ້ອຍ"}
+{"task":"gen","lao":"ນ້ອງສາວ","label":"gap","gold":["ນ້ອງສາວ"],"pred":"ສາລີ້ນໃນ","correct":false,"contains":false,"raw":"ສາລີ້ນໃນ"}
+{"task":"gen","lao":"ນ້ອງຊາຍ","label":"gap","gold":["ນ້ອງຊາຍ"],"pred":"໗ີ້ນ້ອງນ້ອຍ","correct":false,"contains":false,"raw":"໗ີ້ນ້ອງນ້ອຍ"}
+{"task":"gen","lao":"ຫຼານຊາຍ","label":"partial","gold":["ຫຼານຊາຍ"],"pred":"ເຈົ້ານ້ອງ","correct":false,"contains":false,"raw":"ເຈົ້ານ້ອງ"}
+{"task":"gen","lao":"ຫຼານສາວ","label":"partial","gold":["ຫຼານສາວ"],"pred":"ເຈົ້ານ້ອງ","correct":false,"contains":false,"raw":"ເຈົ້ານ້ອງ"}
+{"task":"gen","lao":"ພີ່ນ້ອງ","label":"partial","gold":["ພີ່ນ້ອງ"],"pred":"ເພື່ອນນ້ອງ","correct":false,"contains":false,"raw":"ເພື່ອນນ້ອງ"}

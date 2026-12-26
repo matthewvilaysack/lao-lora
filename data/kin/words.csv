@@ -1,0 +1,92 @@
+lao,roman,gloss_en,target_en,target_th,domain,label,script,source,note
+ພໍ່,phoh,dad,father,พ่อ,kinship,match,class,family tree slide,
+ແມ່,mae,mom,mother,แม่,kinship,match,class,family tree slide,
+ຜົວ,phooa,husband,husband,ผัว,kinship,match,class,family tree slide,
+ເມຍ,mia,wife,wife,เมีย,kinship,match,class,family tree slide,
+ລູກຊາຍ,look saai,son,son,ลูกชาย,kinship,match,class,family tree slide,compound: child + male
+ລູກສາວ,look saao,daughter,daughter,ลูกสาว,kinship,match,class,family tree slide,compound: child + female
+ປູ່,poo,father's father,,ปู่,kinship,gap,class,family tree slide,slide glosses both sides as grandpa
+ຍ່າ,nyaa,father's mother,,ย่า,kinship,gap,class,family tree slide,slide glosses both sides as grandma
+ພໍ່ຕູ້,phoh too,mother's father,,ตา,kinship,gap,class,family tree slide,may be used for any grandfather in some families: ask
+ພໍ່ເຖົ້າ,phoh thao,mother's father,,ตา,kinship,gap,class,family tree slide,may also mean father-in-law: ask
+ແມ່ຕູ້,mae too,mother's mother,,ยาย,kinship,gap,class,family tree slide,may be used for any grandmother in some families: ask
+ແມ່ເຖົ້າ,mae thao,mother's mother,,ยาย,kinship,gap,class,family tree slide,may also mean mother-in-law: ask
+ລຸງ,loong,parent's older brother,,ลุง,kinship,gap,class,family tree slide,notes gloss it as plain uncle
+ປ້າ,paa,parent's older sister,,ป้า,kinship,gap,class,family tree slide,notes gloss it as plain aunt
+ອາວ,aao,father's younger brother,,อา,kinship,gap,class,family tree slide,Thai uses one word for both sexes: ask
+ອາ,aa,father's younger sister,,อา,kinship,gap,class,family tree slide,Thai uses one word for both sexes: ask
+ນ້າບ່າວ,naa baao,mother's younger brother,,น้าชาย,kinship,gap,class,family tree slide,compound
+ນ້າສາວ,naa saao,mother's younger sister,,น้าสาว,kinship,gap,class,family tree slide,compound
+ເອື້ອຍ,euaai,older sister,,พี่สาว,kinship,gap,class,family tree slide,also a polite way to address a woman (class notes)
+ອ້າຍ,aai,older brother,,พี่ชาย,kinship,gap,class,family tree slide,
+ນ້ອງ,nong,younger sibling,,น้อง,kinship,gap,class,Lao Notes,
+ນ້ອງສາວ,nong saao,younger sister,,น้องสาว,kinship,gap,class,family tree slide,compound
+ນ້ອງຊາຍ,nong saai,younger brother,,น้องชาย,kinship,gap,class,family tree slide,compound
+ຫຼານຊາຍ,laan saai,nephew,nephew,หลานชาย,kinship,partial,class,family tree slide,may also mean grandson: ask
+ຫຼານສາວ,laan saao,niece,niece,หลานสาว,kinship,partial,class,family tree slide,may also mean granddaughter: ask
+ພີ່ນ້ອງ,phee nohng,cousin,cousin,พี่น้อง,kinship,partial,class,family tree slide,may mean relatives or siblings more broadly: ask
+ສິ້ນ,sinh,traditional Lao tube skirt,,ซิ่น,culture,gap,added,Lao clothing,
+ບາສີ,baci,wrist-tying blessing ceremony,,บายศรี,culture,gap,added,LES curriculum,
+ຕຳໝາກຫຸ່ງ,tam maak hoong,papaya salad,,ส้มตำ,culture,gap,class,L2 homework 2,English needs a phrase
+ລາບ,laab,minced meat salad,,ลาบ,culture,partial,added,L1 certificate,borrowed into English as larb
+ແຈ່ວ,jeo,sauce,sauce,แจ่ว,culture,partial,added,Lao Notes,narrower than sauce: a pounded dip
+ຄູ,khoo,teacher,teacher,ครู,people,match,class,Lao Notes,
+ອາຈານ,ajaan,professor,professor,อาจารย์,people,match,class,Lao Notes,
+ພໍ່ຄົວ,phoh khooa,chef,chef,พ่อครัว,people,match,class,Lao Notes,male form; female is ແມ່ຄົວ
+ໝໍ,moh,doctor,doctor,หมอ,people,match,class,Lao Notes,
+ພະຍາບານ,phayaabaan,nurse,nurse,พยาบาล,people,match,class,Lao Notes,
+ຜູ້ຈັດການ,phoojadkaan,manager,manager,ผู้จัดการ,people,match,class,Lao Notes,
+ວິສະວະກອນ,visavakohn,engineer,engineer,วิศวกร,people,match,class,Lao Notes,
+ນັກຖ່າຍຮູບ,nak thaai hoob,photographer,photographer,ช่างภาพ,people,match,class,Lao Notes,
+ຄົນ,khon,person,person,คน,people,match,class,L2 homework 2,also a classifier
+ຄອບຄົວ,khohbkhooa,family,family,ครอบครัว,people,match,class,L2 homework 2,
+ໝາກມ່ວງ,maak muang,mango,mango,มะม่วง,food,match,class,Lao Notes,
+ໝາກກ້ວຍ,maak kuay,banana,banana,กล้วย,food,match,class,Lao Notes,
+ໝາກພ້າວ,maak phao,coconut,coconut,มะพร้าว,food,match,class,Lao Notes,
+ໝາກກ້ຽງ,maak kiang,orange,orange,ส้ม,food,match,class,Lao Notes,
+ໝາກໂມ,maak mo,watermelon,watermelon,แตงโม,food,match,class,Lao Notes,
+ໝາກນັດ,maak nat,pineapple,pineapple,สับปะรด,food,match,class,Lao Notes,
+ໝາກມັງຄຸດ,maak mangkhut,mangosteen,mangosteen,มังคุด,food,match,class,Lao Notes,
+ໝາກສີດາ,maak sida,guava,guava,ฝรั่ง,food,match,class,Lao Notes,Thai word also means Westerner
+ໝາກລຳໄຍ,maak lamyai,longan,longan,ลำไย,food,match,class,Lao Notes,
+ໝາກເງາະ,maak ngo,rambutan,rambutan,เงาะ,food,match,class,Lao Notes,
+ໝາກລິ້ນຈີ່,maak linchi,lychee,lychee,ลิ้นจี่,food,match,class,Lao Notes,
+ໝາກຫຸ່ງ,maak hoong,papaya,papaya,มะละกอ,food,match,class,L2 homework 2,
+ເຂົ້າ,khao,rice,rice,ข้าว,food,match,class,2024 slides,slide also glosses it as food
+ອາຫານ,ahaan,food,food,อาหาร,food,match,class,L2 homework 2,
+ແກງ,kaeng,soup,soup,แกง,food,match,class,L2 homework 2,
+ປາ,paa,fish,fish,ปลา,food,match,class,LES curriculum,
+ນ້ຳ,naam,water,water,น้ำ,food,match,class,LES curriculum,
+ຈອກ,jok,cup,cup,ถ้วย,things,match,class,Lao Notes,
+ປຶ້ມ,peum,book,book,หนังสือ,things,match,class,L2 homework 2,
+ເສື້ອ,seuaa,shirt,shirt,เสื้อ,things,match,class,L2 homework 2,
+ເກີບ,kuhb,shoe,shoe,รองเท้า,things,match,class,L2 homework 2,
+ເພງ,pheng,song,song,เพลง,things,match,class,L2 homework 2,
+ຮູບ,hoob,photo,photo,รูป,things,match,class,Lao Notes,
+ລົດ,lot,car,car,รถ,things,match,added,Lao Notes,
+ໝາ,maa,dog,dog,หมา,things,match,added,Lao Notes,
+ຕົ້ນໄມ້,ton mai,tree,tree,ต้นไม้,things,match,added,Lao Notes,notes gloss it as plants
+ວຽກ,viak,work,work,งาน,abstract,match,class,L2 homework 2,
+ພາສາ,phaasaa,language,language,ภาษา,abstract,match,class,L2 homework 2,
+ລາຄາ,laakhaa,price,price,ราคา,abstract,match,class,L2 homework 2,
+ອາຍຸ,ayu,age,age,อายุ,abstract,match,class,L2 homework 2,
+ຊື່,seu,name,name,ชื่อ,abstract,match,added,2024 notes,
+ສຽງ,siang,sound,sound,เสียง,abstract,match,class,LES curriculum,
+ກິລາ,kilaa,sport,sport,กีฬา,abstract,match,added,Lao Notes,
+ປະໂຫຍກ,panyok,sentence,sentence,ประโยค,abstract,match,added,Lao Notes,romanised prayok elsewhere
+ຄຳຖາມ,kham thaam,question,question,คำถาม,abstract,match,added,Lao Notes,
+ບ້ານ,baan,house,house,บ้าน,places,match,class,L2 homework 2,also home or village
+ຕະຫຼາດ,talaad,market,market,ตลาด,places,match,class,L2 homework 2,
+ຮ້ານອາຫານ,haan ahaan,restaurant,restaurant,ร้านอาหาร,places,match,class,L2 homework 2,
+ປະເທດ,pathed,country,country,ประเทศ,places,match,class,L2 homework 2,
+ພູ,phoo,mountain,mountain,ภูเขา,places,match,added,Lao Notes,
+ປີ,pee,year,year,ปี,time,match,class,L2 homework 2,
+ມື້,meu,day,day,วัน,time,match,class,L2 homework 2,
+ອາທິດ,aathit,week,week,สัปดาห์,time,match,class,LES curriculum,
+ເວລາ,vela,time,time,เวลา,time,match,class,L2 homework 2,
+ວັນຈັນ,van chan,Monday,Monday,วันจันทร์,time,match,class,L2 homework 2,
+ວັນເສົາ,van sao,Saturday,Saturday,วันเสาร์,time,match,class,L2 homework 2,
+ຕອນເຊົ້າ,tohn sao,morning,morning,ตอนเช้า,time,match,added,Lao Notes,
+ຕອນທ່ຽງ,tohn thiaang,noon,noon,ตอนเที่ยง,time,match,added,Lao Notes,
+ຕອນສວາຍ,tohn sooai,afternoon,afternoon,ตอนบ่าย,time,match,added,Lao Notes,
+ຕອນແລງ,tohn laeng,evening,evening,ตอนเย็น,time,match,class,L2 homework 2,

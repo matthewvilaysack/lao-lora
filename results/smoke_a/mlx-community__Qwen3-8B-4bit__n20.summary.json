@@ -1,0 +1,18 @@
+{
+  "model": "mlx-community/Qwen3-8B-4bit",
+  "n": 20,
+  "subset_seed": 0,
+  "accuracy": 75.0,
+  "by_type": {
+    "K12 Foundational Education": 75.0,
+    "Knowledge Application": 75.0
+  },
+  "unparsed_pct": 0.0,
+  "pred_dist": {
+    "B": 7,
+    "C": 7,
+    "D": 5,
+    "A": 1
+  },
+  "seconds": 17
+}

@@ -1,0 +1,20 @@
+{"data_type":"K12 Foundational Education","gold":"B","pred":"B","raw":"B. 1914","correct":true}
+{"data_type":"K12 Foundational Education","gold":"A","pred":"A","raw":"Answer: A","correct":true}
+{"data_type":"K12 Foundational Education","gold":"C","pred":"D","raw":"D. ພຣະເຈົ້າອ�","correct":false}
+{"data_type":"K12 Foundational Education","gold":"B","pred":"C","raw":"C","correct":false}
+{"data_type":"K12 Foundational Education","gold":"C","pred":"D","raw":"D. ຟະແຣງຄນ ຣູ","correct":false}
+{"data_type":"K12 Foundational Education","gold":"D","pred":"D","raw":"D. ໂຣບສະປຽຣ໌","correct":true}
+{"data_type":"K12 Foundational Education","gold":"B","pred":"B","raw":"B. ພືດບົກ","correct":true}
+{"data_type":"K12 Foundational Education","gold":"B","pred":"B","raw":"Answer: B. ງູ","correct":true}
+{"data_type":"K12 Foundational Education","gold":"B","pred":"B","raw":"B. ວັດທະນະທຳດ","correct":true}
+{"data_type":"K12 Foundational Education","gold":"C","pred":"C","raw":"Answer: C","correct":true}
+{"data_type":"K12 Foundational Education","gold":"C","pred":"C","raw":"Answer: C. 48","correct":true}
+{"data_type":"K12 Foundational Education","gold":"D","pred":"D","raw":"Answer: D. ລາກ","correct":true}
+{"data_type":"Knowledge Application","gold":"B","pred":"B","raw":"Answer: B","correct":true}
+{"data_type":"Knowledge Application","gold":"C","pred":"C","raw":"C","correct":true}
+{"data_type":"Knowledge Application","gold":"C","pred":"B","raw":"Answer: B","correct":false}
+{"data_type":"Knowledge Application","gold":"C","pred":"C","raw":"Answer: C","correct":true}
+{"data_type":"Knowledge Application","gold":"C","pred":"C","raw":"Answer: C","correct":true}
+{"data_type":"Knowledge Application","gold":"A","pred":"C","raw":"C","correct":false}
+{"data_type":"Knowledge Application","gold":"D","pred":"D","raw":"D","correct":true}
+{"data_type":"Knowledge Application","gold":"B","pred":"B","raw":"Answer: B","correct":true}

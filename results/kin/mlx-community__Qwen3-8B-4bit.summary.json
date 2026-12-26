@@ -1,0 +1,25 @@
+{
+  "model": "mlx-community/Qwen3-8B-4bit",
+  "words": 26,
+  "seconds": 66,
+  "gen": {
+    "accuracy": 0.0,
+    "by_label": {
+      "gap": 0.0,
+      "match": 0.0,
+      "partial": 0.0
+    },
+    "no_answer_pct": 0.0,
+    "contains_accuracy": 0.0
+  },
+  "mcq": {
+    "accuracy": 80.8,
+    "by_label": {
+      "gap": 70.6,
+      "match": 100.0,
+      "partial": 100.0
+    },
+    "no_answer_pct": 0.0
+  },
+  "recognize_minus_produce": 80.8
+}
